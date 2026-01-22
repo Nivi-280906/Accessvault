@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h3>SecureDocs</h3>
+    <a class="active">Dashboard</a>
+    <a onclick="location.href='upload.html'">My Files</a>
+    <a onclick="location.href='view.html'">Shared Files</a>
+    <a onclick="logout()">Logout</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h2>Recent Files</h2>
+      <div class="user-info">
+        <span id="userName"></span>
+      </div>
+    </div>
+
+    <!-- FILE TABLE -->
+    <table class="file-table">
+      <thead>
+        <tr>
+          <th>File Name</th>
+          <th>Purpose</th>
+          <th>Owner</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="fileTable">
+      </tbody>
+    </table>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
